@@ -568,5 +568,24 @@
     ],
     "message_id": 789,
     "is_evergreen": false
+  },
+  {
+    "id": "goout_so9120272000",
+    "title": "so 9. 1. 2027 20:00",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/mama-je-spat/szkcnpy/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 790,
+    "is_evergreen": false
   }
 ]

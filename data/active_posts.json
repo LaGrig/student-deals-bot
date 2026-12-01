@@ -46,5 +46,17 @@
     "type": "game",
     "posted_at": 1795785305.88813,
     "max_ttl": 1796390105.88813
+  },
+  "goout_so9120272000": {
+    "message_id": 790,
+    "title": "so 9. 1. 2027 20:00",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/mama-je-spat/szkcnpy/",
+    "source_link": "https://goout.net/sk/mama-je-spat/szkcnpy/",
+    "type": "event",
+    "posted_at": 1796128478.5804975,
+    "max_ttl": 1796733278.5804975
   }
 }
