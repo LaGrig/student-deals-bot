@@ -58,5 +58,17 @@
     "type": "event",
     "posted_at": 1796128478.5804975,
     "max_ttl": 1796733278.5804975
+  },
+  "goout_pi26220271730": {
+    "message_id": 791,
+    "title": "pi 26. 2. 2027 17:30",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szqytny/",
+    "source_link": "https://goout.net/sk/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szqytny/",
+    "type": "event",
+    "posted_at": 1796217573.3108373,
+    "max_ttl": 1796822373.3108373
   }
 }
