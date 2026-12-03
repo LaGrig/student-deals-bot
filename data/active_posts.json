@@ -70,5 +70,29 @@
     "type": "event",
     "posted_at": 1796217573.3108373,
     "max_ttl": 1796822373.3108373
+  },
+  "egs_72bd05148adb4e2cacb8b2efaa4c0297": {
+    "message_id": 792,
+    "title": "Strange Antiquities",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо €16.19)",
+    "target_link": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
+    "source_link": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
+    "type": "game",
+    "posted_at": 1796319298.8408134,
+    "max_ttl": 1796924098.8408134
+  },
+  "3869": {
+    "message_id": 793,
+    "title": "Strange Antiquities (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $17.99)",
+    "target_link": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1796319298.8408134,
+    "max_ttl": 1796924098.8408134
   }
 }
