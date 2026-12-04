@@ -494,63 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_0623017cf9f341efbe07557f46beb4e8",
-    "title": "Firestone - кликер idle онлайн RPG",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 786,
-    "is_evergreen": false
-  },
-  {
-    "id": "egs_f0a333114190492c84a9decd2bb43875",
-    "title": "Bread and Fred",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо €13.49)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 787,
-    "is_evergreen": false
-  },
-  {
-    "id": "3857",
-    "title": "Bread and Fred (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $14.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 788,
-    "is_evergreen": false
-  },
-  {
     "id": "3859",
     "title": "Vertical Drop Heroes HD Steam Key Giveaway",
     "category": "игры",
@@ -643,6 +586,44 @@
       "игры"
     ],
     "message_id": 793,
+    "is_evergreen": false
+  },
+  {
+    "id": "goout_zajtra2100",
+    "title": "zajtra 21:00",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/luca-brassi10x+raphael+zayo/szqauny/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 794,
+    "is_evergreen": false
+  },
+  {
+    "id": "goout_so26122200530",
+    "title": "so 26. 12. 22:00–5:30",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/brokenbase-xl38/szskiqy/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 795,
     "is_evergreen": false
   }
 ]

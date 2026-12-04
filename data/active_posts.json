@@ -1,40 +1,4 @@
 {
-  "egs_0623017cf9f341efbe07557f46beb4e8": {
-    "message_id": 786,
-    "title": "Firestone - кликер idle онлайн RPG",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "target_link": "https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f",
-    "source_link": "https://store.epicgames.com/p/1185abfe7c554a1e8c528aba37bf3d0f",
-    "type": "game",
-    "posted_at": 1795715763.2099457,
-    "max_ttl": 1796320563.2099457
-  },
-  "egs_f0a333114190492c84a9decd2bb43875": {
-    "message_id": 787,
-    "title": "Bread and Fred",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо €13.49)",
-    "target_link": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-    "source_link": "https://store.epicgames.com/p/3435439bd89847608f5299fb297d1466",
-    "type": "game",
-    "posted_at": 1795715763.2099457,
-    "max_ttl": 1796320563.2099457
-  },
-  "3857": {
-    "message_id": 788,
-    "title": "Bread and Fred (Epic Games) Giveaway",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо $14.99)",
-    "target_link": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-    "source_link": "https://www.gamerpower.com/open/bread-and-fred-epic-games-giveaway",
-    "type": "game",
-    "posted_at": 1795715763.2099457,
-    "max_ttl": 1796320563.2099457
-  },
   "3859": {
     "message_id": 789,
     "title": "Vertical Drop Heroes HD Steam Key Giveaway",
@@ -94,5 +58,29 @@
     "type": "game",
     "posted_at": 1796319298.8408134,
     "max_ttl": 1796924098.8408134
+  },
+  "goout_zajtra2100": {
+    "message_id": 794,
+    "title": "zajtra 21:00",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/luca-brassi10x+raphael+zayo/szqauny/",
+    "source_link": "https://goout.net/sk/luca-brassi10x+raphael+zayo/szqauny/",
+    "type": "event",
+    "posted_at": 1796378511.3313417,
+    "max_ttl": 1796983311.3313417
+  },
+  "goout_so26122200530": {
+    "message_id": 795,
+    "title": "so 26. 12. 22:00–5:30",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/brokenbase-xl38/szskiqy/",
+    "source_link": "https://goout.net/sk/brokenbase-xl38/szskiqy/",
+    "type": "event",
+    "posted_at": 1796378511.3313417,
+    "max_ttl": 1796983311.3313417
   }
 }
