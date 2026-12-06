@@ -70,5 +70,17 @@
     "type": "event",
     "posted_at": 1796378511.3313417,
     "max_ttl": 1796983311.3313417
+  },
+  "goout_71220261012027": {
+    "message_id": 796,
+    "title": "7. 12. 2026–10. 1. 2027",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/po-stopach-yetiho/szqelqy/",
+    "source_link": "https://goout.net/sk/po-stopach-yetiho/szqelqy/",
+    "type": "event",
+    "posted_at": 1796531445.289705,
+    "max_ttl": 1797136245.289705
   }
 }
