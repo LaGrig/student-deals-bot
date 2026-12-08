@@ -82,5 +82,29 @@
     "type": "event",
     "posted_at": 1796531445.289705,
     "max_ttl": 1797136245.289705
+  },
+  "3874": {
+    "message_id": 797,
+    "title": "Zi (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $8.99)",
+    "target_link": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1796704906.1471677,
+    "max_ttl": 1797309706.1471677
+  },
+  "3873": {
+    "message_id": 798,
+    "title": "Julai (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $8.99)",
+    "target_link": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1796704906.1471677,
+    "max_ttl": 1797309706.1471677
   }
 }
