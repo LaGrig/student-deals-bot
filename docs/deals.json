@@ -494,25 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "goout_pi26220271730",
-    "title": "pi 26. 2. 2027 17:30",
-    "category": "ивенты",
-    "badge": "🎭 [Ивенты]",
-    "benefit": "Студенческие билеты / Вход свободный",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://goout.net/sk/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szqytny/",
-    "main_tag": "ивенты",
-    "extra_tags": [
-      "ивенты"
-    ],
-    "message_id": 791,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_72bd05148adb4e2cacb8b2efaa4c0297",
     "title": "Strange Antiquities",
     "category": "игры",
@@ -643,6 +624,25 @@
       "игры"
     ],
     "message_id": 798,
+    "is_evergreen": false
+  },
+  {
+    "id": "1302",
+    "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $14.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 799,
     "is_evergreen": false
   }
 ]
