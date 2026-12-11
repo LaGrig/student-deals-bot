@@ -1,28 +1,4 @@
 {
-  "egs_72bd05148adb4e2cacb8b2efaa4c0297": {
-    "message_id": 792,
-    "title": "Strange Antiquities",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо €16.19)",
-    "target_link": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
-    "source_link": "https://store.epicgames.com/p/e87a7fa33e704dedb97a9927f0750857",
-    "type": "game",
-    "posted_at": 1796319298.8408134,
-    "max_ttl": 1796924098.8408134
-  },
-  "3869": {
-    "message_id": 793,
-    "title": "Strange Antiquities (Epic Games) Giveaway",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо $17.99)",
-    "target_link": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-    "source_link": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-    "type": "game",
-    "posted_at": 1796319298.8408134,
-    "max_ttl": 1796924098.8408134
-  },
   "goout_zajtra2100": {
     "message_id": 794,
     "title": "zajtra 21:00",
@@ -118,5 +94,17 @@
     "type": "game",
     "posted_at": 1796903144.0223093,
     "max_ttl": 1797507944.0223093
+  },
+  "egs_641526672f1141f68b0c0d2ae293e523": {
+    "message_id": 802,
+    "title": "Skull and Bones Deluxe Edition",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
+    "source_link": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
+    "type": "game",
+    "posted_at": 1796964798.8414228,
+    "max_ttl": 1797569598.8414228
   }
 }
