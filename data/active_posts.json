@@ -1,28 +1,4 @@
 {
-  "goout_zajtra2100": {
-    "message_id": 794,
-    "title": "zajtra 21:00",
-    "category": "Ивенты",
-    "main_tag": "ивенты",
-    "benefit": "Студенческие билеты / Вход свободный",
-    "target_link": "https://goout.net/sk/luca-brassi10x+raphael+zayo/szqauny/",
-    "source_link": "https://goout.net/sk/luca-brassi10x+raphael+zayo/szqauny/",
-    "type": "event",
-    "posted_at": 1796378511.3313417,
-    "max_ttl": 1796983311.3313417
-  },
-  "goout_so26122200530": {
-    "message_id": 795,
-    "title": "so 26. 12. 22:00–5:30",
-    "category": "Ивенты",
-    "main_tag": "ивенты",
-    "benefit": "Студенческие билеты / Вход свободный",
-    "target_link": "https://goout.net/sk/brokenbase-xl38/szskiqy/",
-    "source_link": "https://goout.net/sk/brokenbase-xl38/szskiqy/",
-    "type": "event",
-    "posted_at": 1796378511.3313417,
-    "max_ttl": 1796983311.3313417
-  },
   "goout_71220261012027": {
     "message_id": 796,
     "title": "7. 12. 2026–10. 1. 2027",
@@ -106,5 +82,17 @@
     "type": "game",
     "posted_at": 1796964798.8414228,
     "max_ttl": 1797569598.8414228
+  },
+  "goout_201120262122027": {
+    "message_id": 803,
+    "title": "20. 11. 2026–21. 2. 2027",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/preco-dizajn-vyber-narodnej-ceny-za-dizajn-2024+2025/sznrqqy/",
+    "source_link": "https://goout.net/sk/preco-dizajn-vyber-narodnej-ceny-za-dizajn-2024+2025/sznrqqy/",
+    "type": "event",
+    "posted_at": 1797036891.7008455,
+    "max_ttl": 1797641691.7008455
   }
 }

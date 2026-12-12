@@ -494,44 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "goout_zajtra2100",
-    "title": "zajtra 21:00",
-    "category": "ивенты",
-    "badge": "🎭 [Ивенты]",
-    "benefit": "Студенческие билеты / Вход свободный",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://goout.net/sk/luca-brassi10x+raphael+zayo/szqauny/",
-    "main_tag": "ивенты",
-    "extra_tags": [
-      "ивенты"
-    ],
-    "message_id": 794,
-    "is_evergreen": false
-  },
-  {
-    "id": "goout_so26122200530",
-    "title": "so 26. 12. 22:00–5:30",
-    "category": "ивенты",
-    "badge": "🎭 [Ивенты]",
-    "benefit": "Студенческие билеты / Вход свободный",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://goout.net/sk/brokenbase-xl38/szskiqy/",
-    "main_tag": "ивенты",
-    "extra_tags": [
-      "ивенты"
-    ],
-    "message_id": 795,
-    "is_evergreen": false
-  },
-  {
     "id": "goout_71220261012027",
     "title": "7. 12. 2026–10. 1. 2027",
     "category": "ивенты",
@@ -662,6 +624,25 @@
       "игры"
     ],
     "message_id": 802,
+    "is_evergreen": false
+  },
+  {
+    "id": "goout_201120262122027",
+    "title": "20. 11. 2026–21. 2. 2027",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/preco-dizajn-vyber-narodnej-ceny-za-dizajn-2024+2025/sznrqqy/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 803,
     "is_evergreen": false
   }
 ]
