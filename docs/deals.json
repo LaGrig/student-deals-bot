@@ -494,44 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "3877",
-    "title": "PInlody Midnight Gold (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $4.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 800,
-    "is_evergreen": false
-  },
-  {
-    "id": "3876",
-    "title": "Wondering Heart (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $4.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 801,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_641526672f1141f68b0c0d2ae293e523",
     "title": "Skull and Bones Deluxe Edition",
     "category": "игры",
@@ -605,6 +567,44 @@
       "игры"
     ],
     "message_id": 805,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_b5d4165634b946f2a40e5162a7b6288f",
+    "title": "My Time at Sandrock",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/my-time-at-sandrock",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 806,
+    "is_evergreen": false
+  },
+  {
+    "id": "3888",
+    "title": "My Time at Sandrock (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $39.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 807,
     "is_evergreen": false
   }
 ]
