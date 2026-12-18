@@ -58,5 +58,41 @@
     "type": "game",
     "posted_at": 1797528185.7831578,
     "max_ttl": 1798132985.7831578
+  },
+  "egs_7b086ec5e2da42aa95a0197c4bea79e2": {
+    "message_id": 808,
+    "title": "PlateUp!",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/plateup-a99631",
+    "source_link": "https://store.epicgames.com/p/plateup-a99631",
+    "type": "game",
+    "posted_at": 1797613146.0672383,
+    "max_ttl": 1798217946.0672383
+  },
+  "3895": {
+    "message_id": 809,
+    "title": "PlateUp! (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $19.99)",
+    "target_link": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1797613146.0672383,
+    "max_ttl": 1798217946.0672383
+  },
+  "2994": {
+    "message_id": 810,
+    "title": "Breathedge (Steam) Key Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $24.99)",
+    "target_link": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+    "source_link": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+    "type": "game",
+    "posted_at": 1797613146.0672383,
+    "max_ttl": 1798217946.0672383
   }
 }
