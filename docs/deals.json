@@ -494,25 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_641526672f1141f68b0c0d2ae293e523",
-    "title": "Skull and Bones Deluxe Edition",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 802,
-    "is_evergreen": false
-  },
-  {
     "id": "goout_201120262122027",
     "title": "20. 11. 2026–21. 2. 2027",
     "category": "ивенты",
