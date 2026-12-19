@@ -94,5 +94,17 @@
     "type": "game",
     "posted_at": 1797635560.277097,
     "max_ttl": 1798240360.277097
+  },
+  "egs_72467132b3e742c79481a79eaf6c9acc": {
+    "message_id": 812,
+    "title": "1000xRESIST",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/1000xresist-fd0537",
+    "source_link": "https://store.epicgames.com/p/1000xresist-fd0537",
+    "type": "game",
+    "posted_at": 1797696491.593057,
+    "max_ttl": 1798301291.593057
   }
 }

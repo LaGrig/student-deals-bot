@@ -644,5 +644,24 @@
     ],
     "message_id": 811,
     "is_evergreen": false
+  },
+  {
+    "id": "egs_72467132b3e742c79481a79eaf6c9acc",
+    "title": "1000xRESIST",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/1000xresist-fd0537",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 812,
+    "is_evergreen": false
   }
 ]
