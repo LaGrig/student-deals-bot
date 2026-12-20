@@ -682,5 +682,24 @@
     ],
     "message_id": 813,
     "is_evergreen": false
+  },
+  {
+    "id": "egs_81a75596086e4f83892d91474be74590",
+    "title": "Graveyard Keeper",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/graveyard-keeper-fa5116",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 814,
+    "is_evergreen": false
   }
 ]
