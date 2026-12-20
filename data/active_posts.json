@@ -130,5 +130,29 @@
     "type": "game",
     "posted_at": 1797783893.7123744,
     "max_ttl": 1798388693.7123744
+  },
+  "3901": {
+    "message_id": 815,
+    "title": "Graveyard Keeper (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $19.99)",
+    "target_link": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1797807319.2722363,
+    "max_ttl": 1798412119.2722363
+  },
+  "goout_pi242027": {
+    "message_id": 816,
+    "title": "pi 2. 4. 2027",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/similivinlife-gemini-and-proud-tour/szxpsqy/",
+    "source_link": "https://goout.net/sk/similivinlife-gemini-and-proud-tour/szxpsqy/",
+    "type": "event",
+    "posted_at": 1797807319.2722363,
+    "max_ttl": 1798412119.2722363
   }
 }
