@@ -739,5 +739,43 @@
     ],
     "message_id": 816,
     "is_evergreen": false
+  },
+  {
+    "id": "egs_74af9838712c44f7a8c3fd70a42b8acb",
+    "title": "Demonic Mahjong",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 817,
+    "is_evergreen": false
+  },
+  {
+    "id": "3902",
+    "title": "Demonic Mahjong (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $16.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 818,
+    "is_evergreen": false
   }
 ]
