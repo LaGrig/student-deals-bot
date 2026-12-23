@@ -178,5 +178,29 @@
     "type": "game",
     "posted_at": 1797973694.904969,
     "max_ttl": 1798578494.904969
+  },
+  "egs_86cc1add6fcb4338a3507126ecb8c12b": {
+    "message_id": 821,
+    "title": "Fortune Seller",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/fortune-seller-218103",
+    "source_link": "https://store.epicgames.com/p/fortune-seller-218103",
+    "type": "game",
+    "posted_at": 1798049953.8037918,
+    "max_ttl": 1798654753.8037918
+  },
+  "3907": {
+    "message_id": 822,
+    "title": "Fortune Seller (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $6.99)",
+    "target_link": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1798049953.8037918,
+    "max_ttl": 1798654753.8037918
   }
 }
