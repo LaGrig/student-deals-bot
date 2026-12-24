@@ -1,28 +1,4 @@
 {
-  "egs_b5d4165634b946f2a40e5162a7b6288f": {
-    "message_id": 806,
-    "title": "My Time at Sandrock",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "target_link": "https://store.epicgames.com/p/my-time-at-sandrock",
-    "source_link": "https://store.epicgames.com/p/my-time-at-sandrock",
-    "type": "game",
-    "posted_at": 1797528185.7831578,
-    "max_ttl": 1798132985.7831578
-  },
-  "3888": {
-    "message_id": 807,
-    "title": "My Time at Sandrock (Epic Games) Giveaway",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо $39.99)",
-    "target_link": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-    "source_link": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-    "type": "game",
-    "posted_at": 1797528185.7831578,
-    "max_ttl": 1798132985.7831578
-  },
   "egs_7b086ec5e2da42aa95a0197c4bea79e2": {
     "message_id": 808,
     "title": "PlateUp!",
@@ -202,5 +178,29 @@
     "type": "game",
     "posted_at": 1798049953.8037918,
     "max_ttl": 1798654753.8037918
+  },
+  "egs_b515df1279a240a493e3841f3e6a0dc3": {
+    "message_id": 823,
+    "title": "Sea of Stars: Sunset Edition",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+    "source_link": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+    "type": "game",
+    "posted_at": 1798135133.957307,
+    "max_ttl": 1798739933.957307
+  },
+  "3908": {
+    "message_id": 824,
+    "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $34.99)",
+    "target_link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1798135133.957307,
+    "max_ttl": 1798739933.957307
   }
 }

@@ -494,44 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_b5d4165634b946f2a40e5162a7b6288f",
-    "title": "My Time at Sandrock",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/my-time-at-sandrock",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 806,
-    "is_evergreen": false
-  },
-  {
-    "id": "3888",
-    "title": "My Time at Sandrock (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $39.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 807,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_7b086ec5e2da42aa95a0197c4bea79e2",
     "title": "PlateUp!",
     "category": "игры",
@@ -814,6 +776,44 @@
       "игры"
     ],
     "message_id": 822,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_b515df1279a240a493e3841f3e6a0dc3",
+    "title": "Sea of Stars: Sunset Edition",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 823,
+    "is_evergreen": false
+  },
+  {
+    "id": "3908",
+    "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $34.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 824,
     "is_evergreen": false
   }
 ]
