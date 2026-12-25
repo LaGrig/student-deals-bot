@@ -202,5 +202,17 @@
     "type": "game",
     "posted_at": 1798135133.957307,
     "max_ttl": 1798739933.957307
+  },
+  "goout_zajtra2200530": {
+    "message_id": 825,
+    "title": "zajtra 22:00–5:30",
+    "category": "Ивенты",
+    "main_tag": "ивенты",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "target_link": "https://goout.net/sk/brokenbase-xl-38-circadian+cockroach/szskiqy/",
+    "source_link": "https://goout.net/sk/brokenbase-xl-38-circadian+cockroach/szskiqy/",
+    "type": "event",
+    "posted_at": 1798169818.431201,
+    "max_ttl": 1798774618.431201
   }
 }
