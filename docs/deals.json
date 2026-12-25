@@ -494,25 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "3896",
-    "title": "Vampire Party (Steam) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $1.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 811,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_72467132b3e742c79481a79eaf6c9acc",
     "title": "1000xRESIST",
     "category": "игры",
@@ -814,6 +795,25 @@
       "игры"
     ],
     "message_id": 827,
+    "is_evergreen": false
+  },
+  {
+    "id": "3915",
+    "title": "The Seven Enchantments (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $9.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 828,
     "is_evergreen": false
   }
 ]
