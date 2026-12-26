@@ -494,25 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_72467132b3e742c79481a79eaf6c9acc",
-    "title": "1000xRESIST",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/1000xresist-fd0537",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 812,
-    "is_evergreen": false
-  },
-  {
     "id": "3899",
     "title": "1000xRESIST (Epic Games) Giveaway",
     "category": "игры",
@@ -833,6 +814,44 @@
       "игры"
     ],
     "message_id": 829,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_a8e2ea044b3940f5ac72d4a6b287f3b4",
+    "title": "UNBEATABLE",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/unbeatable-e0ea49",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 830,
+    "is_evergreen": false
+  },
+  {
+    "id": "3917",
+    "title": "UNBEATABLE (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $27.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 831,
     "is_evergreen": false
   }
 ]

@@ -1,16 +1,4 @@
 {
-  "egs_72467132b3e742c79481a79eaf6c9acc": {
-    "message_id": 812,
-    "title": "1000xRESIST",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "target_link": "https://store.epicgames.com/p/1000xresist-fd0537",
-    "source_link": "https://store.epicgames.com/p/1000xresist-fd0537",
-    "type": "game",
-    "posted_at": 1797696491.593057,
-    "max_ttl": 1798301291.593057
-  },
   "3899": {
     "message_id": 813,
     "title": "1000xRESIST (Epic Games) Giveaway",
@@ -214,5 +202,29 @@
     "type": "game",
     "posted_at": 1798256050.7103684,
     "max_ttl": 1798860850.7103684
+  },
+  "egs_a8e2ea044b3940f5ac72d4a6b287f3b4": {
+    "message_id": 830,
+    "title": "UNBEATABLE",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/unbeatable-e0ea49",
+    "source_link": "https://store.epicgames.com/p/unbeatable-e0ea49",
+    "type": "game",
+    "posted_at": 1798304497.3192477,
+    "max_ttl": 1798909297.3192477
+  },
+  "3917": {
+    "message_id": 831,
+    "title": "UNBEATABLE (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $27.99)",
+    "target_link": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1798304497.3192477,
+    "max_ttl": 1798909297.3192477
   }
 }
