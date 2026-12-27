@@ -494,25 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_81a75596086e4f83892d91474be74590",
-    "title": "Graveyard Keeper",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/graveyard-keeper-fa5116",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 814,
-    "is_evergreen": false
-  },
-  {
     "id": "3901",
     "title": "Graveyard Keeper (Epic Games) Giveaway",
     "category": "игры",
@@ -833,6 +814,44 @@
       "игры"
     ],
     "message_id": 831,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_c44e9c5a41fd409baca8acb28887ecd8",
+    "title": "Monument Valley 3",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/monument-valley-3-e8f642",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 832,
+    "is_evergreen": false
+  },
+  {
+    "id": "3918",
+    "title": "Monument Valley 3 (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $14.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/monument-valley-3-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 833,
     "is_evergreen": false
   }
 ]
