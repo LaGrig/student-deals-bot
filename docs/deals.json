@@ -494,44 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_74af9838712c44f7a8c3fd70a42b8acb",
-    "title": "Demonic Mahjong",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 817,
-    "is_evergreen": false
-  },
-  {
-    "id": "3902",
-    "title": "Demonic Mahjong (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $16.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 818,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_b2472cbf4aba450cb3b11381e23636a8",
     "title": "Dungeon Clawler",
     "category": "игры",
@@ -833,6 +795,44 @@
       "игры"
     ],
     "message_id": 834,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_a531d855e14041518358f2d1f743adde",
+    "title": "Alien: Isolation",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/alien-isolation",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 835,
+    "is_evergreen": false
+  },
+  {
+    "id": "609",
+    "title": "Alien: Isolation (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $39.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 836,
     "is_evergreen": false
   }
 ]

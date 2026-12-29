@@ -1,28 +1,4 @@
 {
-  "egs_74af9838712c44f7a8c3fd70a42b8acb": {
-    "message_id": 817,
-    "title": "Demonic Mahjong",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "target_link": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
-    "source_link": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
-    "type": "game",
-    "posted_at": 1797885006.5184565,
-    "max_ttl": 1798489806.5184565
-  },
-  "3902": {
-    "message_id": 818,
-    "title": "Demonic Mahjong (Epic Games) Giveaway",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо $16.99)",
-    "target_link": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-    "source_link": "https://www.gamerpower.com/open/demonic-mahjong-epic-games-giveaway",
-    "type": "game",
-    "posted_at": 1797885006.5184565,
-    "max_ttl": 1798489806.5184565
-  },
   "egs_b2472cbf4aba450cb3b11381e23636a8": {
     "message_id": 819,
     "title": "Dungeon Clawler",
@@ -214,5 +190,29 @@
     "type": "game",
     "posted_at": 1798429013.5388415,
     "max_ttl": 1799033813.5388415
+  },
+  "egs_a531d855e14041518358f2d1f743adde": {
+    "message_id": 835,
+    "title": "Alien: Isolation",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/alien-isolation",
+    "source_link": "https://store.epicgames.com/p/alien-isolation",
+    "type": "game",
+    "posted_at": 1798503593.4185672,
+    "max_ttl": 1799108393.4185672
+  },
+  "609": {
+    "message_id": 836,
+    "title": "Alien: Isolation (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $39.99)",
+    "target_link": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+    "source_link": "https://www.gamerpower.com/open/free-alien-isolation-epic-store",
+    "type": "game",
+    "posted_at": 1798503593.4185672,
+    "max_ttl": 1799108393.4185672
   }
 }
