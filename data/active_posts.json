@@ -214,5 +214,29 @@
     "type": "game",
     "posted_at": 1798503593.4185672,
     "max_ttl": 1799108393.4185672
+  },
+  "egs_6530149f2d574e2a923fe059027e1473": {
+    "message_id": 837,
+    "title": "The Survivalists",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/the-survivalists-a43bfc",
+    "source_link": "https://store.epicgames.com/p/the-survivalists-a43bfc",
+    "type": "game",
+    "posted_at": 1798571841.8442204,
+    "max_ttl": 1799176641.8442204
+  },
+  "3920": {
+    "message_id": 838,
+    "title": "The Survivalists (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $24.99)",
+    "target_link": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1798571841.8442204,
+    "max_ttl": 1799176641.8442204
   }
 }
