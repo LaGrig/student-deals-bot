@@ -494,44 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_86cc1add6fcb4338a3507126ecb8c12b",
-    "title": "Fortune Seller",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/fortune-seller-218103",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 821,
-    "is_evergreen": false
-  },
-  {
-    "id": "3907",
-    "title": "Fortune Seller (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $6.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/fortune-seller-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 822,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_b515df1279a240a493e3841f3e6a0dc3",
     "title": "Sea of Stars: Sunset Edition",
     "category": "игры",
@@ -833,6 +795,44 @@
       "игры"
     ],
     "message_id": 838,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_59e442a7230d4f5ea04d51c79d4eda1e",
+    "title": "Another Crab's Treasure",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 841,
+    "is_evergreen": false
+  },
+  {
+    "id": "3922",
+    "title": "Another Crab's Treasure (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $29.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 842,
     "is_evergreen": false
   }
 ]
