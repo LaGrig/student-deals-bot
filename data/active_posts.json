@@ -1,28 +1,4 @@
 {
-  "egs_b515df1279a240a493e3841f3e6a0dc3": {
-    "message_id": 823,
-    "title": "Sea of Stars: Sunset Edition",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "target_link": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
-    "source_link": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
-    "type": "game",
-    "posted_at": 1798135133.957307,
-    "max_ttl": 1798739933.957307
-  },
-  "3908": {
-    "message_id": 824,
-    "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
-    "category": "Игры",
-    "main_tag": "игры",
-    "benefit": "Бесплатно 100% (вместо $34.99)",
-    "target_link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-    "source_link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-    "type": "game",
-    "posted_at": 1798135133.957307,
-    "max_ttl": 1798739933.957307
-  },
   "goout_zajtra2200530": {
     "message_id": 825,
     "title": "zajtra 22:00–5:30",
@@ -214,5 +190,29 @@
     "type": "game",
     "posted_at": 1798677763.5249987,
     "max_ttl": 1799282563.5249987
+  },
+  "egs_bc46e442de0b4d2aaf317a947e1c0ce1": {
+    "message_id": 843,
+    "title": "PAYDAY 3",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "target_link": "https://store.epicgames.com/p/payday-3",
+    "source_link": "https://store.epicgames.com/p/payday-3",
+    "type": "game",
+    "posted_at": 1798744163.1811035,
+    "max_ttl": 1799348963.1811035
+  },
+  "3923": {
+    "message_id": 844,
+    "title": "PAYDAY 3 (Epic Games) Giveaway",
+    "category": "Игры",
+    "main_tag": "игры",
+    "benefit": "Бесплатно 100% (вместо $29.99)",
+    "target_link": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+    "source_link": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+    "type": "game",
+    "posted_at": 1798744163.1811035,
+    "max_ttl": 1799348963.1811035
   }
 }

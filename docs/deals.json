@@ -494,44 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "egs_b515df1279a240a493e3841f3e6a0dc3",
-    "title": "Sea of Stars: Sunset Edition",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо Бесплатно)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 823,
-    "is_evergreen": false
-  },
-  {
-    "id": "3908",
-    "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
-    "category": "игры",
-    "badge": "🎮 [Игры]",
-    "benefit": "Бесплатно 100% (вместо $34.99)",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://www.gamerpower.com/open/sea-of-stars-sunset-edition-epic-games-giveaway",
-    "main_tag": "игры",
-    "extra_tags": [
-      "игры"
-    ],
-    "message_id": 824,
-    "is_evergreen": false
-  },
-  {
     "id": "goout_zajtra2200530",
     "title": "zajtra 22:00–5:30",
     "category": "ивенты",
@@ -833,6 +795,44 @@
       "игры"
     ],
     "message_id": 842,
+    "is_evergreen": false
+  },
+  {
+    "id": "egs_bc46e442de0b4d2aaf317a947e1c0ce1",
+    "title": "PAYDAY 3",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо Бесплатно)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://store.epicgames.com/p/payday-3",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 843,
+    "is_evergreen": false
+  },
+  {
+    "id": "3923",
+    "title": "PAYDAY 3 (Epic Games) Giveaway",
+    "category": "игры",
+    "badge": "🎮 [Игры]",
+    "benefit": "Бесплатно 100% (вместо $29.99)",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
+    "main_tag": "игры",
+    "extra_tags": [
+      "игры"
+    ],
+    "message_id": 844,
     "is_evergreen": false
   }
 ]
