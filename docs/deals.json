@@ -494,25 +494,6 @@
     "is_evergreen": true
   },
   {
-    "id": "goout_zajtra2200530",
-    "title": "zajtra 22:00–5:30",
-    "category": "ивенты",
-    "badge": "🎭 [Ивенты]",
-    "benefit": "Студенческие билеты / Вход свободный",
-    "duration": "Временное предложение",
-    "region": "Онлайн / Кошице",
-    "requirements": "Учётная запись платформы",
-    "description": "",
-    "how_to": "Перейдите по ссылке предложения.",
-    "link": "https://goout.net/sk/brokenbase-xl-38-circadian+cockroach/szskiqy/",
-    "main_tag": "ивенты",
-    "extra_tags": [
-      "ивенты"
-    ],
-    "message_id": 825,
-    "is_evergreen": false
-  },
-  {
     "id": "egs_b147a2be906141109b85a94b5a8d54e0",
     "title": "DEATHLOOP",
     "category": "игры",
