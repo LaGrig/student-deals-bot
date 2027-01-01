@@ -834,5 +834,81 @@
     ],
     "message_id": 844,
     "is_evergreen": false
+  },
+  {
+    "id": "goout_so912000",
+    "title": "so 9. 1. 20:00",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/mama-je-spat/szkcnpy/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 845,
+    "is_evergreen": false
+  },
+  {
+    "id": "goout_pi24",
+    "title": "pi 2. 4.",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/similivinlife-gemini-and-proud-tour/szxpsqy/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 846,
+    "is_evergreen": false
+  },
+  {
+    "id": "goout_pi53",
+    "title": "pi 5. 3.",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://goout.net/sk/alan-murin/szdsspy/",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 847,
+    "is_evergreen": false
+  },
+  {
+    "id": "goout_2027GoOutPLGAllrightsrese",
+    "title": "© 2027 GoOut PLG. All rights reserved.",
+    "category": "ивенты",
+    "badge": "🎭 [Ивенты]",
+    "benefit": "Студенческие билеты / Вход свободный",
+    "duration": "Временное предложение",
+    "region": "Онлайн / Кошице",
+    "requirements": "Учётная запись платформы",
+    "description": "",
+    "how_to": "Перейдите по ссылке предложения.",
+    "link": "https://apps.apple.com/cz/app/goout-your-cultural-guide/id1151779596?itscg=30200&itsct=apps_box_badge&mttnsubad=1151779596",
+    "main_tag": "ивенты",
+    "extra_tags": [
+      "ивенты"
+    ],
+    "message_id": 848,
+    "is_evergreen": false
   }
 ]
